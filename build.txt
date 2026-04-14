@@ -1,0 +1,554 @@
+[  0%] Building CXX object CMakeFiles/objects.dir/src/ws_address.cpp.o
+[  0%] Building CXX object CMakeFiles/objects.dir/src/ws_connecter.cpp.o
+[  1%] Building CXX object CMakeFiles/objects.dir/src/ws_decoder.cpp.o
+[  1%] Building CXX object CMakeFiles/objects.dir/src/ws_encoder.cpp.o
+[  1%] Building CXX object CMakeFiles/objects.dir/src/ws_engine.cpp.o
+[  1%] Building CXX object CMakeFiles/objects.dir/src/ws_listener.cpp.o
+[  2%] Building C object CMakeFiles/objects.dir/external/sha1/sha1.c.o
+[  2%] Building CXX object CMakeFiles/objects.dir/src/precompiled.cpp.o
+[  2%] Building CXX object CMakeFiles/objects.dir/src/address.cpp.o
+[  2%] Building CXX object CMakeFiles/objects.dir/src/channel.cpp.o
+[  3%] Building CXX object CMakeFiles/objects.dir/src/client.cpp.o
+[  3%] Building CXX object CMakeFiles/objects.dir/src/clock.cpp.o
+[  3%] Building CXX object CMakeFiles/objects.dir/src/ctx.cpp.o
+[  3%] Building CXX object CMakeFiles/objects.dir/src/curve_mechanism_base.cpp.o
+[  4%] Building CXX object CMakeFiles/objects.dir/src/curve_client.cpp.o
+[  4%] Building CXX object CMakeFiles/objects.dir/src/curve_server.cpp.o
+[  4%] Building CXX object CMakeFiles/objects.dir/src/dealer.cpp.o
+[  4%] Building CXX object CMakeFiles/objects.dir/src/devpoll.cpp.o
+[  5%] Building CXX object CMakeFiles/objects.dir/src/dgram.cpp.o
+[  5%] Building CXX object CMakeFiles/objects.dir/src/dist.cpp.o
+[  5%] Building CXX object CMakeFiles/objects.dir/src/endpoint.cpp.o
+[  5%] Building CXX object CMakeFiles/objects.dir/src/epoll.cpp.o
+[  6%] Building CXX object CMakeFiles/objects.dir/src/err.cpp.o
+[  6%] Building CXX object CMakeFiles/objects.dir/src/fq.cpp.o
+[  6%] Building CXX object CMakeFiles/objects.dir/src/io_object.cpp.o
+[  6%] Building CXX object CMakeFiles/objects.dir/src/io_thread.cpp.o
+[  7%] Building CXX object CMakeFiles/objects.dir/src/ip.cpp.o
+[  7%] Building CXX object CMakeFiles/objects.dir/src/ipc_address.cpp.o
+[  7%] Building CXX object CMakeFiles/objects.dir/src/ipc_connecter.cpp.o
+[  7%] Building CXX object CMakeFiles/objects.dir/src/ipc_listener.cpp.o
+[  8%] Building CXX object CMakeFiles/objects.dir/src/kqueue.cpp.o
+[  8%] Building CXX object CMakeFiles/objects.dir/src/lb.cpp.o
+[  8%] Building CXX object CMakeFiles/objects.dir/src/mailbox.cpp.o
+[  8%] Building CXX object CMakeFiles/objects.dir/src/mailbox_safe.cpp.o
+[  8%] Building CXX object CMakeFiles/objects.dir/src/mechanism.cpp.o
+[  9%] Building CXX object CMakeFiles/objects.dir/src/mechanism_base.cpp.o
+[  9%] Building CXX object CMakeFiles/objects.dir/src/metadata.cpp.o
+[  9%] Building CXX object CMakeFiles/objects.dir/src/msg.cpp.o
+[  9%] Building CXX object CMakeFiles/objects.dir/src/mtrie.cpp.o
+[ 10%] Building CXX object CMakeFiles/objects.dir/src/norm_engine.cpp.o
+[ 10%] Building CXX object CMakeFiles/objects.dir/src/object.cpp.o
+[ 10%] Building CXX object CMakeFiles/objects.dir/src/options.cpp.o
+[ 10%] Building CXX object CMakeFiles/objects.dir/src/own.cpp.o
+[ 11%] Building CXX object CMakeFiles/objects.dir/src/null_mechanism.cpp.o
+[ 11%] Building CXX object CMakeFiles/objects.dir/src/pair.cpp.o
+[ 11%] Building CXX object CMakeFiles/objects.dir/src/peer.cpp.o
+[ 11%] Building CXX object CMakeFiles/objects.dir/src/pgm_receiver.cpp.o
+[ 12%] Building CXX object CMakeFiles/objects.dir/src/pgm_sender.cpp.o
+[ 12%] Building CXX object CMakeFiles/objects.dir/src/pgm_socket.cpp.o
+[ 12%] Building CXX object CMakeFiles/objects.dir/src/pipe.cpp.o
+[ 12%] Building CXX object CMakeFiles/objects.dir/src/plain_client.cpp.o
+[ 13%] Building CXX object CMakeFiles/objects.dir/src/plain_server.cpp.o
+[ 13%] Building CXX object CMakeFiles/objects.dir/src/poll.cpp.o
+[ 13%] Building CXX object CMakeFiles/objects.dir/src/poller_base.cpp.o
+[ 13%] Building CXX object CMakeFiles/objects.dir/src/polling_util.cpp.o
+[ 14%] Building CXX object CMakeFiles/objects.dir/src/pollset.cpp.o
+[ 14%] Building CXX object CMakeFiles/objects.dir/src/proxy.cpp.o
+[ 14%] Building CXX object CMakeFiles/objects.dir/src/pub.cpp.o
+[ 14%] Building CXX object CMakeFiles/objects.dir/src/pull.cpp.o
+[ 15%] Building CXX object CMakeFiles/objects.dir/src/push.cpp.o
+[ 15%] Building CXX object CMakeFiles/objects.dir/src/random.cpp.o
+[ 15%] Building CXX object CMakeFiles/objects.dir/src/raw_encoder.cpp.o
+[ 15%] Building CXX object CMakeFiles/objects.dir/src/raw_decoder.cpp.o
+[ 16%] Building CXX object CMakeFiles/objects.dir/src/raw_engine.cpp.o
+[ 16%] Building CXX object CMakeFiles/objects.dir/src/reaper.cpp.o
+[ 16%] Building CXX object CMakeFiles/objects.dir/src/rep.cpp.o
+[ 16%] Building CXX object CMakeFiles/objects.dir/src/req.cpp.o
+[ 17%] Building CXX object CMakeFiles/objects.dir/src/router.cpp.o
+[ 17%] Building CXX object CMakeFiles/objects.dir/src/select.cpp.o
+[ 17%] Building CXX object CMakeFiles/objects.dir/src/server.cpp.o
+[ 17%] Building CXX object CMakeFiles/objects.dir/src/session_base.cpp.o
+[ 18%] Building CXX object CMakeFiles/objects.dir/src/signaler.cpp.o
+[ 18%] Building CXX object CMakeFiles/objects.dir/src/socket_base.cpp.o
+[ 18%] Building CXX object CMakeFiles/objects.dir/src/socks.cpp.o
+[ 18%] Building CXX object CMakeFiles/objects.dir/src/socks_connecter.cpp.o
+[ 19%] Building CXX object CMakeFiles/objects.dir/src/stream.cpp.o
+[ 19%] Building CXX object CMakeFiles/objects.dir/src/stream_engine_base.cpp.o
+[ 19%] Building CXX object CMakeFiles/objects.dir/src/sub.cpp.o
+[ 19%] Building CXX object CMakeFiles/objects.dir/src/tcp.cpp.o
+[ 19%] Building CXX object CMakeFiles/objects.dir/src/tcp_address.cpp.o
+[ 20%] Building CXX object CMakeFiles/objects.dir/src/tcp_connecter.cpp.o
+[ 20%] Building CXX object CMakeFiles/objects.dir/src/tcp_listener.cpp.o
+[ 20%] Building CXX object CMakeFiles/objects.dir/src/thread.cpp.o
+[ 20%] Building CXX object CMakeFiles/objects.dir/src/trie.cpp.o
+[ 21%] Building CXX object CMakeFiles/objects.dir/src/radix_tree.cpp.o
+[ 21%] Building CXX object CMakeFiles/objects.dir/src/v1_decoder.cpp.o
+[ 21%] Building CXX object CMakeFiles/objects.dir/src/v1_encoder.cpp.o
+[ 21%] Building CXX object CMakeFiles/objects.dir/src/v2_decoder.cpp.o
+[ 22%] Building CXX object CMakeFiles/objects.dir/src/v2_encoder.cpp.o
+[ 22%] Building CXX object CMakeFiles/objects.dir/src/v3_1_encoder.cpp.o
+[ 22%] Building CXX object CMakeFiles/objects.dir/src/xpub.cpp.o
+[ 22%] Building CXX object CMakeFiles/objects.dir/src/xsub.cpp.o
+[ 23%] Building CXX object CMakeFiles/objects.dir/src/zmq.cpp.o
+[ 23%] Building CXX object CMakeFiles/objects.dir/src/zmq_utils.cpp.o
+[ 23%] Building CXX object CMakeFiles/objects.dir/src/decoder_allocators.cpp.o
+[ 23%] Building CXX object CMakeFiles/objects.dir/src/socket_poller.cpp.o
+[ 24%] Building CXX object CMakeFiles/objects.dir/src/timers.cpp.o
+[ 24%] Building CXX object CMakeFiles/objects.dir/src/radio.cpp.o
+[ 24%] Building CXX object CMakeFiles/objects.dir/src/dish.cpp.o
+[ 24%] Building CXX object CMakeFiles/objects.dir/src/udp_engine.cpp.o
+[ 25%] Building CXX object CMakeFiles/objects.dir/src/udp_address.cpp.o
+[ 25%] Building CXX object CMakeFiles/objects.dir/src/scatter.cpp.o
+[ 25%] Building CXX object CMakeFiles/objects.dir/src/gather.cpp.o
+[ 25%] Building CXX object CMakeFiles/objects.dir/src/ip_resolver.cpp.o
+[ 26%] Building CXX object CMakeFiles/objects.dir/src/zap_client.cpp.o
+[ 26%] Building CXX object CMakeFiles/objects.dir/src/zmtp_engine.cpp.o
+[ 26%] Building CXX object CMakeFiles/objects.dir/src/stream_connecter_base.cpp.o
+[ 26%] Building CXX object CMakeFiles/objects.dir/src/stream_listener_base.cpp.o
+[ 27%] Building CXX object CMakeFiles/objects.dir/src/tipc_address.cpp.o
+[ 27%] Building CXX object CMakeFiles/objects.dir/src/tipc_connecter.cpp.o
+[ 27%] Building CXX object CMakeFiles/objects.dir/src/tipc_listener.cpp.o
+[ 27%] Built target objects
+[ 28%] Linking CXX shared library lib/libzmq.so
+[ 28%] Built target libzmq
+[ 28%] Linking CXX static library lib/libzmq.a
+[ 28%] Built target libzmq-static
+[ 28%] Building CXX object CMakeFiles/local_lat.dir/perf/local_lat.cpp.o
+[ 28%] Linking CXX executable bin/local_lat
+[ 28%] Built target local_lat
+[ 28%] Building CXX object CMakeFiles/remote_lat.dir/perf/remote_lat.cpp.o
+[ 28%] Linking CXX executable bin/remote_lat
+[ 28%] Built target remote_lat
+[ 29%] Building CXX object CMakeFiles/local_thr.dir/perf/local_thr.cpp.o
+[ 29%] Linking CXX executable bin/local_thr
+[ 29%] Built target local_thr
+[ 29%] Building CXX object CMakeFiles/remote_thr.dir/perf/remote_thr.cpp.o
+[ 30%] Linking CXX executable bin/remote_thr
+[ 30%] Built target remote_thr
+[ 31%] Building CXX object CMakeFiles/inproc_lat.dir/perf/inproc_lat.cpp.o
+[ 31%] Linking CXX executable bin/inproc_lat
+[ 31%] Built target inproc_lat
+[ 31%] Building CXX object CMakeFiles/inproc_thr.dir/perf/inproc_thr.cpp.o
+[ 31%] Linking CXX executable bin/inproc_thr
+[ 31%] Built target inproc_thr
+[ 31%] Building CXX object CMakeFiles/proxy_thr.dir/perf/proxy_thr.cpp.o
+[ 32%] Linking CXX executable bin/proxy_thr
+[ 32%] Built target proxy_thr
+[ 32%] Building CXX object CMakeFiles/benchmark_radix_tree.dir/perf/benchmark_radix_tree.cpp.o
+[ 32%] Linking CXX executable bin/benchmark_radix_tree
+[ 32%] Built target benchmark_radix_tree
+[ 32%] Building C object tests/CMakeFiles/unity.dir/__/external/unity/unity.c.o
+[ 33%] Linking C static library ../lib/libunity.a
+[ 33%] Built target unity
+[ 34%] Building CXX object tests/CMakeFiles/testutil-static.dir/testutil.cpp.o
+[ 34%] Building CXX object tests/CMakeFiles/testutil-static.dir/testutil_monitoring.cpp.o
+[ 34%] Building CXX object tests/CMakeFiles/testutil-static.dir/testutil_security.cpp.o
+[ 34%] Building CXX object tests/CMakeFiles/testutil-static.dir/testutil_unity.cpp.o
+[ 35%] Linking CXX static library ../lib/libtestutil-static.a
+[ 35%] Built target testutil-static
+[ 35%] Building CXX object tests/CMakeFiles/testutil.dir/testutil.cpp.o
+[ 36%] Building CXX object tests/CMakeFiles/testutil.dir/testutil_monitoring.cpp.o
+[ 36%] Building CXX object tests/CMakeFiles/testutil.dir/testutil_security.cpp.o
+[ 36%] Building CXX object tests/CMakeFiles/testutil.dir/testutil_unity.cpp.o
+[ 36%] Linking CXX static library ../lib/libtestutil.a
+[ 36%] Built target testutil
+[ 36%] Building CXX object tests/CMakeFiles/test_ancillaries.dir/test_ancillaries.cpp.o
+[ 36%] Linking CXX executable ../bin/test_ancillaries
+[ 36%] Built target test_ancillaries
+[ 37%] Building CXX object tests/CMakeFiles/test_system.dir/test_system.cpp.o
+[ 37%] Linking CXX executable ../bin/test_system
+[ 37%] Built target test_system
+[ 37%] Building CXX object tests/CMakeFiles/test_pair_inproc.dir/test_pair_inproc.cpp.o
+[ 37%] Linking CXX executable ../bin/test_pair_inproc
+[ 37%] Built target test_pair_inproc
+[ 37%] Building CXX object tests/CMakeFiles/test_pair_tcp.dir/test_pair_tcp.cpp.o
+[ 37%] Linking CXX executable ../bin/test_pair_tcp
+[ 37%] Built target test_pair_tcp
+[ 37%] Building CXX object tests/CMakeFiles/test_reqrep_inproc.dir/test_reqrep_inproc.cpp.o
+[ 38%] Linking CXX executable ../bin/test_reqrep_inproc
+[ 38%] Built target test_reqrep_inproc
+[ 38%] Building CXX object tests/CMakeFiles/test_reqrep_tcp.dir/test_reqrep_tcp.cpp.o
+[ 39%] Linking CXX executable ../bin/test_reqrep_tcp
+[ 39%] Built target test_reqrep_tcp
+[ 39%] Building CXX object tests/CMakeFiles/test_hwm.dir/test_hwm.cpp.o
+[ 40%] Linking CXX executable ../bin/test_hwm
+[ 40%] Built target test_hwm
+[ 40%] Building CXX object tests/CMakeFiles/test_hwm_pubsub.dir/test_hwm_pubsub.cpp.o
+[ 40%] Linking CXX executable ../bin/test_hwm_pubsub
+[ 40%] Built target test_hwm_pubsub
+[ 41%] Building CXX object tests/CMakeFiles/test_reqrep_device.dir/test_reqrep_device.cpp.o
+[ 41%] Linking CXX executable ../bin/test_reqrep_device
+[ 41%] Built target test_reqrep_device
+[ 42%] Building CXX object tests/CMakeFiles/test_sub_forward.dir/test_sub_forward.cpp.o
+[ 42%] Linking CXX executable ../bin/test_sub_forward
+[ 42%] Built target test_sub_forward
+[ 42%] Building CXX object tests/CMakeFiles/test_invalid_rep.dir/test_invalid_rep.cpp.o
+[ 43%] Linking CXX executable ../bin/test_invalid_rep
+[ 43%] Built target test_invalid_rep
+[ 43%] Building CXX object tests/CMakeFiles/test_msg_flags.dir/test_msg_flags.cpp.o
+[ 44%] Linking CXX executable ../bin/test_msg_flags
+[ 44%] Built target test_msg_flags
+[ 44%] Building CXX object tests/CMakeFiles/test_msg_ffn.dir/test_msg_ffn.cpp.o
+[ 44%] Linking CXX executable ../bin/test_msg_ffn
+[ 44%] Built target test_msg_ffn
+[ 45%] Building CXX object tests/CMakeFiles/test_connect_resolve.dir/test_connect_resolve.cpp.o
+[ 45%] Linking CXX executable ../bin/test_connect_resolve
+[ 45%] Built target test_connect_resolve
+[ 45%] Building CXX object tests/CMakeFiles/test_immediate.dir/test_immediate.cpp.o
+[ 46%] Linking CXX executable ../bin/test_immediate
+[ 46%] Built target test_immediate
+[ 46%] Building CXX object tests/CMakeFiles/test_last_endpoint.dir/test_last_endpoint.cpp.o
+[ 47%] Linking CXX executable ../bin/test_last_endpoint
+[ 47%] Built target test_last_endpoint
+[ 48%] Building CXX object tests/CMakeFiles/test_term_endpoint.dir/test_term_endpoint.cpp.o
+[ 48%] Linking CXX executable ../bin/test_term_endpoint
+[ 48%] Built target test_term_endpoint
+[ 48%] Building CXX object tests/CMakeFiles/test_router_mandatory.dir/test_router_mandatory.cpp.o
+[ 48%] Linking CXX executable ../bin/test_router_mandatory
+[ 48%] Built target test_router_mandatory
+[ 49%] Building CXX object tests/CMakeFiles/test_probe_router.dir/test_probe_router.cpp.o
+[ 49%] Linking CXX executable ../bin/test_probe_router
+[ 49%] Built target test_probe_router
+[ 49%] Building CXX object tests/CMakeFiles/test_stream.dir/test_stream.cpp.o
+[ 49%] Linking CXX executable ../bin/test_stream
+[ 49%] Built target test_stream
+[ 49%] Building CXX object tests/CMakeFiles/test_stream_empty.dir/test_stream_empty.cpp.o
+[ 49%] Linking CXX executable ../bin/test_stream_empty
+[ 49%] Built target test_stream_empty
+[ 50%] Building CXX object tests/CMakeFiles/test_stream_disconnect.dir/test_stream_disconnect.cpp.o
+[ 50%] Linking CXX executable ../bin/test_stream_disconnect
+[ 50%] Built target test_stream_disconnect
+[ 51%] Building CXX object tests/CMakeFiles/test_disconnect_inproc.dir/test_disconnect_inproc.cpp.o
+[ 51%] Linking CXX executable ../bin/test_disconnect_inproc
+[ 51%] Built target test_disconnect_inproc
+[ 51%] Building CXX object tests/CMakeFiles/test_unbind_wildcard.dir/test_unbind_wildcard.cpp.o
+[ 51%] Linking CXX executable ../bin/test_unbind_wildcard
+[ 51%] Built target test_unbind_wildcard
+[ 51%] Building CXX object tests/CMakeFiles/test_ctx_options.dir/test_ctx_options.cpp.o
+[ 51%] Linking CXX executable ../bin/test_ctx_options
+[ 51%] Built target test_ctx_options
+[ 52%] Building CXX object tests/CMakeFiles/test_ctx_destroy.dir/test_ctx_destroy.cpp.o
+[ 52%] Linking CXX executable ../bin/test_ctx_destroy
+[ 52%] Built target test_ctx_destroy
+[ 52%] Building CXX object tests/CMakeFiles/test_security_no_zap_handler.dir/test_security_no_zap_handler.cpp.o
+[ 52%] Linking CXX executable ../bin/test_security_no_zap_handler
+[ 52%] Built target test_security_no_zap_handler
+[ 52%] Building CXX object tests/CMakeFiles/test_security_null.dir/test_security_null.cpp.o
+[ 53%] Linking CXX executable ../bin/test_security_null
+[ 53%] Built target test_security_null
+[ 53%] Building CXX object tests/CMakeFiles/test_security_plain.dir/test_security_plain.cpp.o
+[ 53%] Linking CXX executable ../bin/test_security_plain
+[ 53%] Built target test_security_plain
+[ 53%] Building CXX object tests/CMakeFiles/test_security_zap.dir/test_security_zap.cpp.o
+[ 54%] Linking CXX executable ../bin/test_security_zap
+[ 54%] Built target test_security_zap
+[ 54%] Building CXX object tests/CMakeFiles/test_iov.dir/test_iov.cpp.o
+[ 54%] Linking CXX executable ../bin/test_iov
+[ 54%] Built target test_iov
+[ 55%] Building CXX object tests/CMakeFiles/test_spec_req.dir/test_spec_req.cpp.o
+[ 55%] Linking CXX executable ../bin/test_spec_req
+[ 55%] Built target test_spec_req
+[ 55%] Building CXX object tests/CMakeFiles/test_spec_rep.dir/test_spec_rep.cpp.o
+[ 55%] Linking CXX executable ../bin/test_spec_rep
+[ 55%] Built target test_spec_rep
+[ 55%] Building CXX object tests/CMakeFiles/test_spec_dealer.dir/test_spec_dealer.cpp.o
+[ 55%] Linking CXX executable ../bin/test_spec_dealer
+[ 55%] Built target test_spec_dealer
+[ 55%] Building CXX object tests/CMakeFiles/test_spec_router.dir/test_spec_router.cpp.o
+[ 55%] Linking CXX executable ../bin/test_spec_router
+[ 55%] Built target test_spec_router
+[ 56%] Building CXX object tests/CMakeFiles/test_spec_pushpull.dir/test_spec_pushpull.cpp.o
+[ 56%] Linking CXX executable ../bin/test_spec_pushpull
+[ 56%] Built target test_spec_pushpull
+[ 57%] Building CXX object tests/CMakeFiles/test_req_correlate.dir/test_req_correlate.cpp.o
+[ 57%] Linking CXX executable ../bin/test_req_correlate
+[ 57%] Built target test_req_correlate
+[ 57%] Building CXX object tests/CMakeFiles/test_req_relaxed.dir/test_req_relaxed.cpp.o
+[ 57%] Linking CXX executable ../bin/test_req_relaxed
+[ 57%] Built target test_req_relaxed
+[ 58%] Building CXX object tests/CMakeFiles/test_conflate.dir/test_conflate.cpp.o
+[ 58%] Linking CXX executable ../bin/test_conflate
+[ 58%] Built target test_conflate
+[ 58%] Building CXX object tests/CMakeFiles/test_inproc_connect.dir/test_inproc_connect.cpp.o
+[ 58%] Linking CXX executable ../bin/test_inproc_connect
+[ 58%] Built target test_inproc_connect
+[ 58%] Building CXX object tests/CMakeFiles/test_issue_566.dir/test_issue_566.cpp.o
+[ 58%] Linking CXX executable ../bin/test_issue_566
+[ 58%] Built target test_issue_566
+[ 58%] Building CXX object tests/CMakeFiles/test_shutdown_stress.dir/test_shutdown_stress.cpp.o
+[ 59%] Linking CXX executable ../bin/test_shutdown_stress
+[ 59%] Built target test_shutdown_stress
+[ 59%] Building CXX object tests/CMakeFiles/test_timeo.dir/test_timeo.cpp.o
+[ 59%] Linking CXX executable ../bin/test_timeo
+[ 59%] Built target test_timeo
+[ 59%] Building CXX object tests/CMakeFiles/test_many_sockets.dir/test_many_sockets.cpp.o
+[ 59%] Linking CXX executable ../bin/test_many_sockets
+[ 59%] Built target test_many_sockets
+[ 59%] Building CXX object tests/CMakeFiles/test_diffserv.dir/test_diffserv.cpp.o
+[ 59%] Linking CXX executable ../bin/test_diffserv
+[ 59%] Built target test_diffserv
+[ 59%] Building CXX object tests/CMakeFiles/test_connect_rid.dir/test_connect_rid.cpp.o
+[ 59%] Linking CXX executable ../bin/test_connect_rid
+[ 59%] Built target test_connect_rid
+[ 59%] Building CXX object tests/CMakeFiles/test_xpub_nodrop.dir/test_xpub_nodrop.cpp.o
+[ 60%] Linking CXX executable ../bin/test_xpub_nodrop
+[ 60%] Built target test_xpub_nodrop
+[ 61%] Building CXX object tests/CMakeFiles/test_pub_invert_matching.dir/test_pub_invert_matching.cpp.o
+[ 61%] Linking CXX executable ../bin/test_pub_invert_matching
+[ 61%] Built target test_pub_invert_matching
+[ 61%] Building CXX object tests/CMakeFiles/test_setsockopt.dir/test_setsockopt.cpp.o
+[ 61%] Linking CXX executable ../bin/test_setsockopt
+[ 61%] Built target test_setsockopt
+[ 61%] Building CXX object tests/CMakeFiles/test_sockopt_hwm.dir/test_sockopt_hwm.cpp.o
+[ 61%] Linking CXX executable ../bin/test_sockopt_hwm
+[ 61%] Built target test_sockopt_hwm
+[ 61%] Building CXX object tests/CMakeFiles/test_heartbeats.dir/test_heartbeats.cpp.o
+[ 61%] Linking CXX executable ../bin/test_heartbeats
+[ 61%] Built target test_heartbeats
+[ 62%] Building CXX object tests/CMakeFiles/test_atomics.dir/test_atomics.cpp.o
+[ 62%] Linking CXX executable ../bin/test_atomics
+[ 62%] Built target test_atomics
+[ 62%] Building CXX object tests/CMakeFiles/test_bind_src_address.dir/test_bind_src_address.cpp.o
+[ 62%] Linking CXX executable ../bin/test_bind_src_address
+[ 62%] Built target test_bind_src_address
+[ 62%] Building CXX object tests/CMakeFiles/test_capabilities.dir/test_capabilities.cpp.o
+[ 62%] Linking CXX executable ../bin/test_capabilities
+[ 62%] Built target test_capabilities
+[ 62%] Building CXX object tests/CMakeFiles/test_metadata.dir/test_metadata.cpp.o
+[ 63%] Linking CXX executable ../bin/test_metadata
+[ 63%] Built target test_metadata
+[ 63%] Building CXX object tests/CMakeFiles/test_router_handover.dir/test_router_handover.cpp.o
+[ 64%] Linking CXX executable ../bin/test_router_handover
+[ 64%] Built target test_router_handover
+[ 65%] Building CXX object tests/CMakeFiles/test_srcfd.dir/test_srcfd.cpp.o
+[ 65%] Linking CXX executable ../bin/test_srcfd
+[ 65%] Built target test_srcfd
+[ 65%] Building CXX object tests/CMakeFiles/test_stream_timeout.dir/test_stream_timeout.cpp.o
+[ 65%] Linking CXX executable ../bin/test_stream_timeout
+[ 65%] Built target test_stream_timeout
+[ 65%] Building CXX object tests/CMakeFiles/test_xpub_manual.dir/test_xpub_manual.cpp.o
+[ 66%] Linking CXX executable ../bin/test_xpub_manual
+[ 66%] Built target test_xpub_manual
+[ 66%] Building CXX object tests/CMakeFiles/test_xpub_topic.dir/test_xpub_topic.cpp.o
+[ 66%] Linking CXX executable ../bin/test_xpub_topic
+[ 66%] Built target test_xpub_topic
+[ 66%] Building CXX object tests/CMakeFiles/test_xpub_welcome_msg.dir/test_xpub_welcome_msg.cpp.o
+[ 66%] Linking CXX executable ../bin/test_xpub_welcome_msg
+[ 66%] Built target test_xpub_welcome_msg
+[ 66%] Building CXX object tests/CMakeFiles/test_xpub_verbose.dir/test_xpub_verbose.cpp.o
+[ 67%] Linking CXX executable ../bin/test_xpub_verbose
+[ 67%] Built target test_xpub_verbose
+[ 67%] Building CXX object tests/CMakeFiles/test_base85.dir/test_base85.cpp.o
+[ 67%] Linking CXX executable ../bin/test_base85
+[ 67%] Built target test_base85
+[ 68%] Building CXX object tests/CMakeFiles/test_bind_after_connect_tcp.dir/test_bind_after_connect_tcp.cpp.o
+[ 68%] Linking CXX executable ../bin/test_bind_after_connect_tcp
+[ 68%] Built target test_bind_after_connect_tcp
+[ 68%] Building CXX object tests/CMakeFiles/test_sodium.dir/test_sodium.cpp.o
+[ 68%] Linking CXX executable ../bin/test_sodium
+[ 68%] Built target test_sodium
+[ 68%] Building CXX object tests/CMakeFiles/test_monitor.dir/test_monitor.cpp.o
+[ 69%] Linking CXX executable ../bin/test_monitor
+[ 69%] Built target test_monitor
+[ 69%] Building CXX object tests/CMakeFiles/test_socket_null.dir/test_socket_null.cpp.o
+[ 70%] Linking CXX executable ../bin/test_socket_null
+[ 70%] Built target test_socket_null
+[ 71%] Building CXX object tests/CMakeFiles/test_reconnect_ivl.dir/test_reconnect_ivl.cpp.o
+[ 71%] Linking CXX executable ../bin/test_reconnect_ivl
+[ 71%] Built target test_reconnect_ivl
+[ 71%] Building CXX object tests/CMakeFiles/test_reconnect_options.dir/test_reconnect_options.cpp.o
+[ 71%] Linking CXX executable ../bin/test_reconnect_options
+[ 71%] Built target test_reconnect_options
+[ 71%] Building CXX object tests/CMakeFiles/test_tcp_accept_filter.dir/test_tcp_accept_filter.cpp.o
+[ 71%] Linking CXX executable ../bin/test_tcp_accept_filter
+[ 71%] Built target test_tcp_accept_filter
+[ 71%] Building CXX object tests/CMakeFiles/test_mock_pub_sub.dir/test_mock_pub_sub.cpp.o
+[ 71%] Linking CXX executable ../bin/test_mock_pub_sub
+[ 71%] Built target test_mock_pub_sub
+[ 71%] Building CXX object tests/CMakeFiles/test_security_gssapi.dir/test_security_gssapi.cpp.o
+[ 72%] Linking CXX executable ../bin/test_security_gssapi
+[ 72%] Built target test_security_gssapi
+[ 72%] Building CXX object tests/CMakeFiles/test_socks.dir/test_socks.cpp.o
+[ 73%] Linking CXX executable ../bin/test_socks
+[ 73%] Built target test_socks
+[ 73%] Building CXX object tests/CMakeFiles/test_connect_null_fuzzer.dir/test_connect_null_fuzzer.cpp.o
+[ 73%] Linking CXX executable ../bin/test_connect_null_fuzzer
+[ 73%] Built target test_connect_null_fuzzer
+[ 74%] Building CXX object tests/CMakeFiles/test_bind_null_fuzzer.dir/test_bind_null_fuzzer.cpp.o
+[ 74%] Linking CXX executable ../bin/test_bind_null_fuzzer
+[ 74%] Built target test_bind_null_fuzzer
+[ 75%] Building CXX object tests/CMakeFiles/test_connect_fuzzer.dir/test_connect_fuzzer.cpp.o
+[ 75%] Linking CXX executable ../bin/test_connect_fuzzer
+[ 75%] Built target test_connect_fuzzer
+[ 75%] Building CXX object tests/CMakeFiles/test_bind_fuzzer.dir/test_bind_fuzzer.cpp.o
+[ 75%] Linking CXX executable ../bin/test_bind_fuzzer
+[ 75%] Built target test_bind_fuzzer
+[ 75%] Building CXX object tests/CMakeFiles/test_ipc_wildcard.dir/test_ipc_wildcard.cpp.o
+[ 76%] Linking CXX executable ../bin/test_ipc_wildcard
+[ 76%] Built target test_ipc_wildcard
+[ 77%] Building CXX object tests/CMakeFiles/test_pair_ipc.dir/test_pair_ipc.cpp.o
+[ 77%] Linking CXX executable ../bin/test_pair_ipc
+[ 77%] Built target test_pair_ipc
+[ 77%] Building CXX object tests/CMakeFiles/test_reqrep_ipc.dir/test_reqrep_ipc.cpp.o
+[ 77%] Linking CXX executable ../bin/test_reqrep_ipc
+[ 77%] Built target test_reqrep_ipc
+[ 77%] Building CXX object tests/CMakeFiles/test_rebind_ipc.dir/test_rebind_ipc.cpp.o
+[ 77%] Linking CXX executable ../bin/test_rebind_ipc
+[ 77%] Built target test_rebind_ipc
+[ 77%] Building CXX object tests/CMakeFiles/test_proxy.dir/test_proxy.cpp.o
+[ 77%] Linking CXX executable ../bin/test_proxy
+[ 77%] Built target test_proxy
+[ 78%] Building CXX object tests/CMakeFiles/test_proxy_hwm.dir/test_proxy_hwm.cpp.o
+[ 78%] Linking CXX executable ../bin/test_proxy_hwm
+[ 78%] Built target test_proxy_hwm
+[ 78%] Building CXX object tests/CMakeFiles/test_proxy_single_socket.dir/test_proxy_single_socket.cpp.o
+[ 78%] Linking CXX executable ../bin/test_proxy_single_socket
+[ 78%] Built target test_proxy_single_socket
+[ 79%] Building CXX object tests/CMakeFiles/test_proxy_steerable.dir/test_proxy_steerable.cpp.o
+[ 79%] Linking CXX executable ../bin/test_proxy_steerable
+[ 79%] Built target test_proxy_steerable
+[ 79%] Building CXX object tests/CMakeFiles/test_proxy_terminate.dir/test_proxy_terminate.cpp.o
+[ 79%] Linking CXX executable ../bin/test_proxy_terminate
+[ 79%] Built target test_proxy_terminate
+[ 79%] Building CXX object tests/CMakeFiles/test_getsockopt_memset.dir/test_getsockopt_memset.cpp.o
+[ 80%] Linking CXX executable ../bin/test_getsockopt_memset
+[ 80%] Built target test_getsockopt_memset
+[ 80%] Building CXX object tests/CMakeFiles/test_filter_ipc.dir/test_filter_ipc.cpp.o
+[ 81%] Linking CXX executable ../bin/test_filter_ipc
+[ 81%] Built target test_filter_ipc
+[ 82%] Building CXX object tests/CMakeFiles/test_stream_exceeds_buffer.dir/test_stream_exceeds_buffer.cpp.o
+[ 82%] Linking CXX executable ../bin/test_stream_exceeds_buffer
+[ 82%] Built target test_stream_exceeds_buffer
+[ 82%] Building CXX object tests/CMakeFiles/test_router_mandatory_hwm.dir/test_router_mandatory_hwm.cpp.o
+[ 83%] Linking CXX executable ../bin/test_router_mandatory_hwm
+[ 83%] Built target test_router_mandatory_hwm
+[ 84%] Building CXX object tests/CMakeFiles/test_use_fd.dir/test_use_fd.cpp.o
+[ 84%] Linking CXX executable ../bin/test_use_fd
+[ 84%] Built target test_use_fd
+[ 84%] Building CXX object tests/CMakeFiles/test_zmq_poll_fd.dir/test_zmq_poll_fd.cpp.o
+[ 84%] Linking CXX executable ../bin/test_zmq_poll_fd
+[ 84%] Built target test_zmq_poll_fd
+[ 84%] Building CXX object tests/CMakeFiles/test_fork.dir/test_fork.cpp.o
+[ 84%] Linking CXX executable ../bin/test_fork
+[ 84%] Built target test_fork
+[ 84%] Building CXX object tests/CMakeFiles/test_abstract_ipc.dir/test_abstract_ipc.cpp.o
+[ 84%] Linking CXX executable ../bin/test_abstract_ipc
+[ 84%] Built target test_abstract_ipc
+[ 84%] Building CXX object tests/CMakeFiles/test_address_tipc.dir/test_address_tipc.cpp.o
+[ 85%] Linking CXX executable ../bin/test_address_tipc
+[ 85%] Built target test_address_tipc
+[ 86%] Building CXX object tests/CMakeFiles/test_pair_tipc.dir/test_pair_tipc.cpp.o
+[ 86%] Linking CXX executable ../bin/test_pair_tipc
+[ 86%] Built target test_pair_tipc
+[ 86%] Building CXX object tests/CMakeFiles/test_reqrep_device_tipc.dir/test_reqrep_device_tipc.cpp.o
+[ 86%] Linking CXX executable ../bin/test_reqrep_device_tipc
+[ 86%] Built target test_reqrep_device_tipc
+[ 86%] Building CXX object tests/CMakeFiles/test_reqrep_tipc.dir/test_reqrep_tipc.cpp.o
+[ 86%] Linking CXX executable ../bin/test_reqrep_tipc
+[ 86%] Built target test_reqrep_tipc
+[ 86%] Building CXX object tests/CMakeFiles/test_router_mandatory_tipc.dir/test_router_mandatory_tipc.cpp.o
+[ 86%] Linking CXX executable ../bin/test_router_mandatory_tipc
+[ 86%] Built target test_router_mandatory_tipc
+[ 86%] Building CXX object tests/CMakeFiles/test_sub_forward_tipc.dir/test_sub_forward_tipc.cpp.o
+[ 86%] Linking CXX executable ../bin/test_sub_forward_tipc
+[ 86%] Built target test_sub_forward_tipc
+[ 86%] Building CXX object tests/CMakeFiles/test_connect_delay_tipc.dir/test_connect_delay_tipc.cpp.o
+[ 86%] Linking CXX executable ../bin/test_connect_delay_tipc
+[ 86%] Built target test_connect_delay_tipc
+[ 86%] Building CXX object tests/CMakeFiles/test_shutdown_stress_tipc.dir/test_shutdown_stress_tipc.cpp.o
+[ 86%] Linking CXX executable ../bin/test_shutdown_stress_tipc
+[ 86%] Built target test_shutdown_stress_tipc
+[ 86%] Building CXX object tests/CMakeFiles/test_term_endpoint_tipc.dir/test_term_endpoint_tipc.cpp.o
+[ 86%] Linking CXX executable ../bin/test_term_endpoint_tipc
+[ 86%] Built target test_term_endpoint_tipc
+[ 86%] Building CXX object tests/CMakeFiles/test_poller.dir/test_poller.cpp.o
+[ 86%] Linking CXX executable ../bin/test_poller
+[ 86%] Built target test_poller
+[ 87%] Building CXX object tests/CMakeFiles/test_thread_safe.dir/test_thread_safe.cpp.o
+[ 87%] Linking CXX executable ../bin/test_thread_safe
+[ 87%] Built target test_thread_safe
+[ 87%] Building CXX object tests/CMakeFiles/test_client_server.dir/test_client_server.cpp.o
+[ 87%] Linking CXX executable ../bin/test_client_server
+[ 87%] Built target test_client_server
+[ 88%] Building CXX object tests/CMakeFiles/test_timers.dir/test_timers.cpp.o
+[ 88%] Linking CXX executable ../bin/test_timers
+[ 88%] Built target test_timers
+[ 89%] Building CXX object tests/CMakeFiles/test_radio_dish.dir/test_radio_dish.cpp.o
+[ 89%] Linking CXX executable ../bin/test_radio_dish
+[ 89%] Built target test_radio_dish
+[ 89%] Building CXX object tests/CMakeFiles/test_scatter_gather.dir/test_scatter_gather.cpp.o
+[ 89%] Linking CXX executable ../bin/test_scatter_gather
+[ 89%] Built target test_scatter_gather
+[ 90%] Building CXX object tests/CMakeFiles/test_dgram.dir/test_dgram.cpp.o
+[ 90%] Linking CXX executable ../bin/test_dgram
+[ 90%] Built target test_dgram
+[ 90%] Building CXX object tests/CMakeFiles/test_app_meta.dir/test_app_meta.cpp.o
+[ 90%] Linking CXX executable ../bin/test_app_meta
+[ 90%] Built target test_app_meta
+[ 90%] Building CXX object tests/CMakeFiles/test_router_notify.dir/test_router_notify.cpp.o
+[ 91%] Linking CXX executable ../bin/test_router_notify
+[ 91%] Built target test_router_notify
+[ 91%] Building CXX object tests/CMakeFiles/test_xpub_manual_last_value.dir/test_xpub_manual_last_value.cpp.o
+[ 91%] Linking CXX executable ../bin/test_xpub_manual_last_value
+[ 91%] Built target test_xpub_manual_last_value
+[ 91%] Building CXX object tests/CMakeFiles/test_peer.dir/test_peer.cpp.o
+[ 91%] Linking CXX executable ../bin/test_peer
+[ 91%] Built target test_peer
+[ 92%] Building CXX object tests/CMakeFiles/test_peer_disconnect.dir/test_peer_disconnect.cpp.o
+[ 92%] Linking CXX executable ../bin/test_peer_disconnect
+[ 92%] Built target test_peer_disconnect
+[ 92%] Building CXX object tests/CMakeFiles/test_msg_init.dir/test_msg_init.cpp.o
+[ 92%] Linking CXX executable ../bin/test_msg_init
+[ 92%] Built target test_msg_init
+[ 93%] Building CXX object tests/CMakeFiles/test_channel.dir/test_channel.cpp.o
+[ 93%] Linking CXX executable ../bin/test_channel
+[ 93%] Built target test_channel
+[ 93%] Building CXX object tests/CMakeFiles/test_hello_msg.dir/test_hello_msg.cpp.o
+[ 94%] Linking CXX executable ../bin/test_hello_msg
+[ 94%] Built target test_hello_msg
+[ 94%] Building CXX object tests/CMakeFiles/test_disconnect_msg.dir/test_disconnect_msg.cpp.o
+[ 94%] Linking CXX executable ../bin/test_disconnect_msg
+[ 94%] Built target test_disconnect_msg
+[ 94%] Building CXX object tests/CMakeFiles/test_hiccup_msg.dir/test_hiccup_msg.cpp.o
+[ 94%] Linking CXX executable ../bin/test_hiccup_msg
+[ 94%] Built target test_hiccup_msg
+[ 94%] Building CXX object tests/CMakeFiles/test_zmq_ppoll_fd.dir/test_zmq_ppoll_fd.cpp.o
+[ 95%] Linking CXX executable ../bin/test_zmq_ppoll_fd
+[ 95%] Built target test_zmq_ppoll_fd
+[ 95%] Building CXX object tests/CMakeFiles/test_xsub_verbose.dir/test_xsub_verbose.cpp.o
+[ 96%] Linking CXX executable ../bin/test_xsub_verbose
+[ 96%] Built target test_xsub_verbose
+[ 96%] Building CXX object tests/CMakeFiles/test_pubsub_topics_count.dir/test_pubsub_topics_count.cpp.o
+[ 96%] Linking CXX executable ../bin/test_pubsub_topics_count
+[ 96%] Built target test_pubsub_topics_count
+[ 96%] Building CXX object tests/CMakeFiles/test_zmq_ppoll_signals.dir/test_zmq_ppoll_signals.cpp.o
+[ 96%] Linking CXX executable ../bin/test_zmq_ppoll_signals
+[ 96%] Built target test_zmq_ppoll_signals
+[ 97%] Building CXX object tests/CMakeFiles/test_busy_poll.dir/test_busy_poll.cpp.o
+[ 97%] Linking CXX executable ../bin/test_busy_poll
+[ 97%] Built target test_busy_poll
+[ 97%] Building CXX object tests/CMakeFiles/test_ws_transport.dir/test_ws_transport.cpp.o
+[ 97%] Linking CXX executable ../bin/test_ws_transport
+[ 97%] Built target test_ws_transport
+[ 97%] Building CXX object unittests/CMakeFiles/unittest_ypipe.dir/unittest_ypipe.cpp.o
+[ 97%] Linking CXX executable ../bin/unittest_ypipe
+[ 97%] Built target unittest_ypipe
+[ 97%] Building CXX object unittests/CMakeFiles/unittest_poller.dir/unittest_poller.cpp.o
+[ 98%] Linking CXX executable ../bin/unittest_poller
+[ 98%] Built target unittest_poller
+[ 98%] Building CXX object unittests/CMakeFiles/unittest_mtrie.dir/unittest_mtrie.cpp.o
+[ 98%] Linking CXX executable ../bin/unittest_mtrie
+[ 98%] Built target unittest_mtrie
+[ 98%] Building CXX object unittests/CMakeFiles/unittest_ip_resolver.dir/unittest_ip_resolver.cpp.o
+[ 99%] Linking CXX executable ../bin/unittest_ip_resolver
+[ 99%] Built target unittest_ip_resolver
+[ 99%] Building CXX object unittests/CMakeFiles/unittest_udp_address.dir/unittest_udp_address.cpp.o
+[100%] Linking CXX executable ../bin/unittest_udp_address
+[100%] Built target unittest_udp_address
+[100%] Building CXX object unittests/CMakeFiles/unittest_radix_tree.dir/unittest_radix_tree.cpp.o
+[100%] Linking CXX executable ../bin/unittest_radix_tree
+[100%] Built target unittest_radix_tree
+[100%] Building CXX object unittests/CMakeFiles/unittest_curve_encoding.dir/unittest_curve_encoding.cpp.o
+[100%] Linking CXX executable ../bin/unittest_curve_encoding
+[100%] Built target unittest_curve_encoding
